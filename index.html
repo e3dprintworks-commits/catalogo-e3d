@@ -151,9 +151,9 @@ footer a{color:var(--blue);font-weight:700}
     <h2>Veja as peças em vídeo</h2>
     <p class="sub">Foto mostra, vídeo convence: o acabamento, a luz acendendo e a peça na mão, do jeito que ela chega pra você.</p>
     <div class="videos">
-      <figure><video controls preload="none" poster="assets/4e8fbaec7c.jpg" src="assets/5a2a1733fe.mp4"></video><figcaption>Kit Natalino<span>Papai Noel, árvore e rena com textura de tricô, na bandeja decorativa.</span></figcaption></figure>
-      <figure><video controls preload="none" poster="assets/26cbf28590.jpg" src="assets/ee7a90092e.mp4"></video><figcaption>Personagens de Natal<span>Personagens avulsos pra montar a sua cena de Natal do seu jeito.</span></figcaption></figure>
-      <figure><video controls preload="none" poster="assets/46870ca796.jpg" src="assets/47a4800aa7.mp4"></video><figcaption>Linha Fé<span>Jesus com a ovelha e peças que carregam significado — pra presentear e evangelizar.</span></figcaption></figure>
+      <figure><video controls playsinline muted loop preload="metadata" poster="assets/4e8fbaec7c.jpg" src="assets/5a2a1733fe.mp4"></video><figcaption>Kit Natalino<span>Papai Noel, árvore e rena com textura de tricô, na bandeja decorativa.</span></figcaption></figure>
+      <figure><video controls playsinline muted loop preload="metadata" poster="assets/26cbf28590.jpg" src="assets/ee7a90092e.mp4"></video><figcaption>Personagens de Natal<span>Personagens avulsos pra montar a sua cena de Natal do seu jeito.</span></figcaption></figure>
+      <figure><video controls playsinline muted loop preload="metadata" poster="assets/46870ca796.jpg" src="assets/47a4800aa7.mp4"></video><figcaption>Linha Fé<span>Jesus com a ovelha e peças que carregam significado — pra presentear e evangelizar.</span></figcaption></figure>
     </div>
   </section>
 
@@ -314,7 +314,7 @@ function closeSheets(){$("#overlay").classList.remove("show");document.querySele
 function openDetail(id){
   var p=PRODUCTS.filter(function(x){return x.id===id})[0];if(!p)return;
   var media=p.video
-    ?'<video controls preload="none" poster="'+p.img+'" src="'+p.video+'"></video>'
+    ?'<video controls playsinline muted loop preload="metadata" poster="'+p.img+'" src="'+p.video+'"></video>'
     :'<img class="big" src="'+p.img+'" alt="'+p.name+'">';
   $("#detailBody").innerHTML='<div class="cols"><div>'+media+'</div><div>'+
     '<span class="tag" style="position:static">'+p.line+'</span>'+
@@ -359,36 +359,5 @@ document.addEventListener("keydown",function(e){if(e.key==="Escape")closeSheets(
 renderFilters();renderGrid();renderCart();
 </script>
 
-<script>
-(function(){
-  var PARTS = {"assets/47a4800aa7.mp4": 6, "assets/5a2a1733fe.mp4": 6, "assets/ee7a90092e.mp4": 5};
-  var cache = {};
-  function load(src){
-    if(cache[src]) return cache[src];
-    var n = PARTS[src]; if(!n) return Promise.resolve(src);
-    var jobs = [];
-    for(var i=0;i<n;i++) jobs.push(fetch(src+'.part'+i).then(function(r){return r.arrayBuffer();}));
-    cache[src] = Promise.all(jobs).then(function(bufs){
-      return URL.createObjectURL(new Blob(bufs,{type:'video/mp4'}));
-    });
-    return cache[src];
-  }
-  function fix(el){
-    var src = el.getAttribute('src');
-    if(src && PARTS[src] && !el.dataset.blobbed){
-      el.dataset.blobbed = '1';
-      load(src).then(function(url){ el.src = url; });
-    }
-  }
-  function scan(root){
-    (root.querySelectorAll ? root.querySelectorAll('video[src]') : []).forEach(fix);
-    if(root.tagName === 'VIDEO') fix(root);
-  }
-  document.addEventListener('DOMContentLoaded', function(){ scan(document); });
-  new MutationObserver(function(muts){
-    muts.forEach(function(m){ m.addedNodes.forEach(function(n){ if(n.nodeType===1) scan(n); }); });
-  }).observe(document.documentElement, {childList:true, subtree:true});
-})();
-</script>
 </body>
 </html>
