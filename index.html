@@ -1,0 +1,394 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta name="description" content="Catálogo E3D Printworks — impressão 3D personalizada em Praia Grande/SP. Festas, geek, corporativo com NFC, fé, luminárias e Natal. Sua ideia vira peça.">
+<link rel="icon" href="data:,">
+<title>Catálogo E3D Printworks — Sua ideia vira peça</title>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Store","name":"E3D Printworks","slogan":"Sua ideia vira peça.","description":"Impressão 3D personalizada: festas, geek, brindes corporativos com NFC, peças de fé, luminárias e decoração de Natal.","address":{"@type":"PostalAddress","addressLocality":"Praia Grande","addressRegion":"SP","addressCountry":"BR"},"telephone":"+55 13 99783-2190","sameAs":["https://www.instagram.com/e3dprintworks","https://wa.me/5513997832190"],"makesOffer":[{"@type": "Offer", "itemOffered": {"@type": "Product", "name": "Organizador de Parede com Ganchos 3D"}, "price": "59.90", "priceCurrency": "BRL"}, {"@type": "Offer", "itemOffered": {"@type": "Product", "name": "Boneco Mario Decorativo 3D"}, "price": "79.90", "priceCurrency": "BRL"}, {"@type": "Offer", "itemOffered": {"@type": "Product", "name": "Mini Jesus Decorativo 3D"}, "price": "15.00", "priceCurrency": "BRL"}, {"@type": "Offer", "itemOffered": {"@type": "Product", "name": "Caneca Monster Impressão 3D"}, "price": "49.90", "priceCurrency": "BRL"}, {"@type": "Offer", "itemOffered": {"@type": "Product", "name": "Luminária Leão Real"}, "price": "79.90", "priceCurrency": "BRL"}, {"@type": "Offer", "itemOffered": {"@type": "Product", "name": "Ovelhinha"}, "price": "79.90", "priceCurrency": "BRL"}, {"@type": "Offer", "itemOffered": {"@type": "Product", "name": "Luminária Anel do Poder"}, "price": "89.90", "priceCurrency": "BRL"}, {"@type": "Offer", "itemOffered": {"@type": "Product", "name": "Luminária Personalizada Palmeiras"}, "price": "79.99", "priceCurrency": "BRL"}, {"@type": "Offer", "itemOffered": {"@type": "Product", "name": "Kit Natalino completo (Papai Noel, árvore, rena e bandeja)"}, "price": "65.00", "priceCurrency": "BRL"}]}
+</script>
+<style>
+:root{--bg:#05070d;--panel:#0b101c;--panel2:#101827;--line:#1d2a44;--txt:#eef3ff;--mut:#9db0d0;--blue:#0aa7ff;--blue2:#0066ff;--green:#25d366;--amber:#ffb020}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(900px 500px at 85% -5%,rgba(0,102,255,.28),transparent 60%),radial-gradient(700px 420px at -10% 30%,rgba(10,167,255,.14),transparent 60%),var(--bg);color:var(--txt);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+button,a,input{min-height:40px;font:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 16px 110px}
+/* hero */
+.hero{display:grid;grid-template-columns:1.25fr .75fr;gap:28px;align-items:center;padding:34px 0 8px}
+.hero .logo{width:92px;height:92px;border-radius:50%;object-fit:cover;border:2px solid rgba(10,167,255,.55);box-shadow:0 0 34px rgba(0,102,255,.45)}
+.hero h1{font-size:clamp(2rem,6vw,3.6rem);line-height:1.02;margin:14px 0 10px;letter-spacing:-.02em}
+.hero h1 em{font-style:normal;color:var(--blue)}
+.hero p.lead{color:var(--mut);font-size:1.06rem;line-height:1.55;margin:0 0 18px;max-width:34rem}
+.cta{display:flex;gap:10px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:8px;border:0;border-radius:999px;padding:12px 20px;font-weight:700;cursor:pointer;text-decoration:none}
+.btn-wa{background:var(--green);color:#04240f}
+.btn-ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
+.btn.disabled,.btn[disabled]{opacity:.45;pointer-events:none}
+.hero-img{border-radius:22px;overflow:hidden;border:1px solid var(--line);box-shadow:0 24px 60px rgba(0,0,0,.5)}
+.hero-img img{width:100%;height:100%;max-height:520px;object-fit:cover;display:block}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}
+.chip{border:1px solid var(--line);background:rgba(16,24,39,.7);border-radius:999px;padding:8px 14px;font-size:.86rem;color:var(--mut)}
+.chip b{color:var(--txt)}
+/* how */
+.how{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:26px 0 6px}
+.how article{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:18px}
+.how .n{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:linear-gradient(135deg,var(--blue),var(--blue2));font-weight:800;margin-bottom:10px}
+.how h3{margin:0 0 6px;font-size:1rem}.how p{margin:0;color:var(--mut);font-size:.92rem;line-height:1.5}
+/* toolbar */
+.toolbar{position:sticky;top:0;z-index:20;background:rgba(5,7,13,.88);backdrop-filter:blur(12px);padding:14px 0 10px;margin-top:22px}
+.search{width:100%;background:var(--panel);border:1px solid var(--line);border-radius:14px;color:var(--txt);padding:13px 16px;font-size:1rem}
+.search::placeholder{color:#63769c}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.filters button{background:var(--panel);color:var(--mut);border:1px solid var(--line);border-radius:999px;padding:9px 16px;cursor:pointer;font-weight:600}
+.filters button[aria-pressed="true"]{background:linear-gradient(135deg,var(--blue),var(--blue2));color:#fff;border-color:transparent}
+/* grid */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px;margin-top:18px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:20px;overflow:hidden;display:flex;flex-direction:column}
+.card .ph{position:relative;cursor:pointer;border:0;padding:0;background:none;width:100%}
+.card .ph img{width:100%;aspect-ratio:4/4.4;object-fit:cover;display:block}
+.tag{position:absolute;top:12px;left:12px;background:rgba(5,7,13,.78);border:1px solid rgba(10,167,255,.5);color:#bfe6ff;border-radius:999px;padding:5px 11px;font-size:.76rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase}
+.vtag{position:absolute;top:12px;right:12px;background:rgba(5,7,13,.78);color:#fff;border-radius:999px;padding:5px 11px;font-size:.76rem;font-weight:700}
+.card .bd{padding:16px;display:flex;flex-direction:column;gap:8px;flex:1}
+.card h3{margin:0;font-size:1.08rem;line-height:1.25}
+.card p{margin:0;color:var(--mut);font-size:.92rem;line-height:1.5;flex:1}
+.meta{font-size:.82rem;color:#7e93ba;line-height:1.5}
+.price{font-size:1.25rem;font-weight:800}
+.price small{font-size:.8rem;color:var(--mut);font-weight:600}
+.price.consulta{font-size:1rem;color:var(--amber)}
+.card .actions{display:flex;flex-direction:column;gap:8px}.card .actions .row{display:flex;gap:8px}.card .actions .row>*{flex:1;min-width:0}.buy{display:block;text-align:center;background:var(--green);color:#04240f;border-radius:12px;padding:12px;font-weight:800;text-decoration:none}.add{width:100%}
+.add{background:linear-gradient(135deg,var(--blue),var(--blue2));color:#fff;border:0;border-radius:12px;padding:12px;font-weight:700;cursor:pointer}
+.add.done{background:#123a24;color:#7de8a8}
+.detail{background:transparent;border:1px solid var(--line);color:var(--txt);border-radius:12px;padding:12px 16px;cursor:pointer;font-weight:600}
+.empty{grid-column:1/-1;text-align:center;color:var(--mut);padding:48px 16px;border:1px dashed var(--line);border-radius:20px}
+/* videos */
+section h2{font-size:clamp(1.5rem,4vw,2.1rem);margin:44px 0 6px;letter-spacing:-.01em}
+section .sub{color:var(--mut);margin:0 0 18px;line-height:1.55;max-width:42rem}
+.videos{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.videos figure{margin:0;background:var(--panel);border:1px solid var(--line);border-radius:20px;overflow:hidden}
+.videos video{width:100%;aspect-ratio:9/13;object-fit:cover;display:block;background:#000}
+.videos figcaption{padding:14px 16px;font-weight:700}
+.videos figcaption span{display:block;font-weight:400;color:var(--mut);font-size:.9rem;margin-top:4px;line-height:1.45}
+/* info */
+.info{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:18px}
+.info article{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:20px}
+.info h3{margin:0 0 8px}.info p,.info li{color:var(--mut);line-height:1.6;font-size:.95rem}
+.info ul{margin:0;padding-left:18px}.info p{margin:0}
+footer{margin-top:48px;border-top:1px solid var(--line);padding-top:24px;color:var(--mut);line-height:1.7;font-size:.94rem}
+footer a{color:var(--blue);font-weight:700}
+/* cart bar + drawer */
+.cartbar{position:fixed;left:16px;right:16px;bottom:calc(14px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));z-index:40;max-width:720px;margin:0 auto;display:none}
+.cartbar.show{display:block}
+.cartbar button{width:100%;background:var(--green);color:#04240f;border:0;border-radius:16px;padding:16px;font-weight:800;font-size:1rem;cursor:pointer;box-shadow:0 16px 40px rgba(0,0,0,.55)}
+.overlay{position:fixed;inset:0;background:rgba(2,4,9,.72);z-index:50;display:none}
+.overlay.show{display:block}
+.sheet{position:fixed;left:0;right:0;bottom:0;z-index:51;background:var(--panel2);border-top:1px solid var(--line);border-radius:24px 24px 0 0;max-height:88dvh;overflow:auto;padding:22px 20px calc(22px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));transform:translateY(105%);transition:transform .25s ease}
+.sheet.show{transform:none}
+.sheet .inner{max-width:720px;margin:0 auto}
+.sheet h3{margin:0 40px 4px 0;font-size:1.3rem}
+.close{position:absolute;top:14px;right:14px;width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:var(--panel);color:var(--txt);cursor:pointer;font-size:1.05rem}
+.line{display:flex;align-items:center;gap:12px;padding:14px 0;border-bottom:1px solid var(--line)}
+.line img{width:54px;height:54px;border-radius:12px;object-fit:cover}
+.line .grow{flex:1}.line b{display:block;line-height:1.3}.line span{color:var(--mut);font-size:.88rem}
+.qty{display:flex;align-items:center;gap:6px}
+.qty button{width:38px;height:38px;border-radius:10px;border:1px solid var(--line);background:var(--panel);color:var(--txt);cursor:pointer;font-size:1.1rem}
+.total{display:flex;justify-content:space-between;padding:16px 0 4px;font-size:1.05rem}
+.total b{font-size:1.3rem}
+.note{color:var(--mut);font-size:.88rem;line-height:1.55}
+.sheet .stack{display:grid;gap:10px;margin-top:16px}
+.sheet .stack .btn{justify-content:center;width:100%}
+/* modal detail */
+.modal .inner{max-width:860px}
+.modal .cols{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.modal img.big,.modal video{width:100%;border-radius:18px;aspect-ratio:4/4.6;object-fit:cover;display:block;background:#000}
+.modal p{color:var(--mut);line-height:1.6}
+.modal ul{color:var(--mut);line-height:1.7;padding-left:18px}
+.toast{position:fixed;left:50%;transform:translate(-50%,20px);bottom:calc(92px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));background:#123a24;color:#a9f2c2;border:1px solid #1f6b40;padding:12px 20px;border-radius:999px;font-weight:700;opacity:0;pointer-events:none;transition:.25s;z-index:60;max-width:92vw;text-align:center}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+@media(max-width:820px){.hero{grid-template-columns:1fr;padding-top:22px}.hero-img{order:-1}.hero-img img{max-height:340px}.how,.videos,.info{grid-template-columns:1fr}.modal .cols{grid-template-columns:1fr}.grid{grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:12px}.card .bd{padding:13px}.card p{font-size:.87rem}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <header class="hero">
+    <div>
+      <img class="logo" src="assets/218cd20554.jpg" alt="Logo da E3D Printworks">
+      <h1>Sua ideia <em>vira peça.</em></h1>
+      <p class="lead">Catálogo da <strong>E3D Printworks</strong>, de Praia Grande/SP: impressão 3D personalizada para festas, geek, empresas, fé e a sua casa. Escolha aqui, monte sua lista e peça direto pelo WhatsApp — a conversa já abre com o pedido escrito, é só enviar.</p>
+      <div class="cta">
+        <a class="btn btn-wa" target="_blank" rel="noopener" href="https://wa.me/5513997832190?text=Ol%C3%A1%2C%20E3D%21%20Vi%20o%20cat%C3%A1logo%20e%20quero%20fazer%20um%20pedido.%20Pode%20me%20ajudar%3F">Pedir no WhatsApp</a>
+        <a class="btn btn-ghost" href="https://www.instagram.com/e3dprintworks">@e3dprintworks</a>
+      </div>
+      <div class="chips">
+        <span class="chip"><b>Prazo</b> · 5 dias úteis (personalizados)</span>
+        <span class="chip"><b>Entrega</b> · em mãos na Baixada Santista</span>
+        <span class="chip"><b>Envio</b> · todo o Brasil, frete a combinar</span>
+        <span class="chip"><b>Empresas</b> · lote a partir de 10 un. com preço de lote</span>
+      </div>
+    </div>
+    <div class="hero-img"><img src="assets/4e8fbaec7c.jpg" alt="Kit Natalino da E3D: Papai Noel, árvore e rena em bandeja, R$ 65"></div>
+  </header>
+
+  <div class="how" aria-label="Como comprar">
+    <article><span class="n">1</span><h3>Escolha no catálogo</h3><p>Veja foto, vídeo e preço de cada peça. Linhas sob consulta são orçadas na conversa.</p></article>
+    <article><span class="n">2</span><h3>Monte a sua lista</h3><p>Adicione as peças que você quer — ou toque em “Pedir no WhatsApp” numa peça só.</p></article>
+    <article><span class="n">3</span><h3>Envie no WhatsApp</h3><p>Toque em “Enviar pedido no WhatsApp” e a conversa já abre com o pedido escrito — é só apertar enviar. A gente confirma personalização, prazo, entrega e pagamento por lá.</p></article>
+  </div>
+
+  <div class="toolbar">
+    <input class="search" id="search" type="search" placeholder="Buscar: luminária, NFC, chaveiro, Natal…" aria-label="Buscar produtos">
+    <div class="filters" id="filters" role="group" aria-label="Filtrar por linha"></div>
+  </div>
+
+  <section aria-label="Produtos">
+    <div class="grid" id="grid"></div>
+  </section>
+
+  <section aria-label="Vídeos">
+    <h2>Veja as peças em vídeo</h2>
+    <p class="sub">Foto mostra, vídeo convence: o acabamento, a luz acendendo e a peça na mão, do jeito que ela chega pra você.</p>
+    <div class="videos">
+      <figure><video controls preload="none" poster="assets/4e8fbaec7c.jpg" src="assets/5a2a1733fe.mp4"></video><figcaption>Kit Natalino<span>Papai Noel, árvore e rena com textura de tricô, na bandeja decorativa.</span></figcaption></figure>
+      <figure><video controls preload="none" poster="assets/26cbf28590.jpg" src="assets/ee7a90092e.mp4"></video><figcaption>Personagens de Natal<span>Personagens avulsos pra montar a sua cena de Natal do seu jeito.</span></figcaption></figure>
+      <figure><video controls preload="none" poster="assets/46870ca796.jpg" src="assets/47a4800aa7.mp4"></video><figcaption>Linha Fé<span>Jesus com a ovelha e peças que carregam significado — pra presentear e evangelizar.</span></figcaption></figure>
+    </div>
+  </section>
+
+  <section aria-label="Informações de compra">
+    <h2>Antes de pedir</h2>
+    <div class="info">
+      <article><h3>Personalização</h3><p>Nome, logo, cor e tamanho sob medida na maioria das peças. Você aprova a prévia antes da produção — nada sai da impressora sem o seu “pode fazer”.</p></article>
+      <article><h3>Prazo e entrega</h3><ul><li>Personalizados: <strong>5 dias úteis</strong> após prévia aprovada e pagamento.</li><li>Disponibilidade e prazo de cada peça: confirme no WhatsApp antes de fechar.</li><li>Entrega em mãos em Praia Grande e Baixada Santista; resto do Brasil com frete a combinar.</li></ul></article>
+      <article><h3>Para empresas</h3><p>Pedido mínimo de 1 unidade. A partir de <strong>10 unidades</strong>, preço de lote — ideal pra brindes, placas NFC de avaliação no Google e chaveiros com a sua marca.</p></article>
+      <article><h3>Não achou o que queria?</h3><p>Esse catálogo é o ponto de partida, não o limite. Manda sua ideia, foto de referência ou logo no WhatsApp que a E3D transforma em peça.</p></article>
+    </div>
+  </section>
+
+  <footer>
+    <strong>E3D Printworks</strong> — Praia Grande/SP · <a href="https://www.instagram.com/e3dprintworks">Instagram @e3dprintworks</a> · <a target="_blank" rel="noopener" href="https://wa.me/5513997832190?text=Ol%C3%A1%2C%20E3D%21%20Vi%20o%20cat%C3%A1logo%20e%20quero%20fazer%20um%20pedido.%20Pode%20me%20ajudar%3F">WhatsApp (13) 99783-2190</a><br>
+    Pedido direto pelo WhatsApp: itens com preço fecham pelo valor do catálogo; itens “sob consulta” são orçados na conversa, conforme tamanho, cor e quantidade.
+  </footer>
+</main>
+
+<div class="cartbar" id="cartbar"><button id="openCart" type="button"></button></div>
+<div class="overlay" id="overlay"></div>
+
+<div class="sheet" id="cartSheet" role="dialog" aria-modal="true" aria-label="Sua lista de pedido">
+  <button class="close" data-close aria-label="Fechar">✕</button>
+  <div class="inner">
+    <h3>Sua lista</h3>
+    <p class="note">Confira os itens e toque em enviar: o WhatsApp da E3D abre direto, já com o pedido escrito. Itens sob consulta entram no orçamento na conversa.</p>
+    <div id="cartLines"></div>
+    <div class="total"><span>Total dos itens com preço</span><b id="cartTotal">R$ 0,00</b></div>
+    <p class="note" id="cartNote"></p>
+    <div class="stack">
+      <a class="btn btn-wa" id="sendWhats" target="_blank" rel="noopener" href="https://wa.me/5513997832190?text=Ol%C3%A1%2C%20E3D%21%20Vi%20o%20cat%C3%A1logo%20e%20quero%20fazer%20um%20pedido.%20Pode%20me%20ajudar%3F">Enviar pedido no WhatsApp</a>
+      <button class="btn btn-ghost" type="button" id="copyList" data-copy-list>Copiar lista</button>
+      <p class="note" style="text-align:center;margin:0">Não abriu? Copie a lista e cole na conversa com a E3D, ou chama direto no <a href="tel:+5513997832190" style="color:var(--green);font-weight:700">(13) 99783-2190</a></p>
+    </div>
+  </div>
+</div>
+
+<div class="sheet modal" id="detailSheet" role="dialog" aria-modal="true" aria-label="Detalhes do produto">
+  <button class="close" data-close aria-label="Fechar">✕</button>
+  <div class="inner" id="detailBody"></div>
+</div>
+
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+var PRODUCTS=[
+{id:"organizador-parede",name:"Organizador de Parede com Ganchos 3D",line:"Casa",img:"assets/ebcf2e2fca.jpg",price:59.9,desc:"Chave, bolsa e fone sempre no mesmo lugar — e nunca mais perdidos pela casa. Ganchos firmes, visual limpo, parede organizada.",meta:"Pedido direto no WhatsApp",details:["Organiza entrada, quarto ou escritório","Cor sob consulta no WhatsApp"]},
+{id:"mario",name:"Boneco Mario Decorativo 3D",line:"Geek",img:"assets/e276050106.jpg",price:79.9,desc:"O encanador mais famoso dos games em figura decorativa com acabamento premium, pra prateleira, setup ou presente de fã.",meta:"Pedido direto no WhatsApp",details:["Outros personagens geek sob encomenda no WhatsApp"]},
+{id:"mini-jesus",name:"Mini Jesus Decorativo 3D",line:"Fé",img:"assets/1c77f58c32.jpg",video:"assets/47a4800aa7.mp4",price:15,desc:"Pequeno no tamanho, gigante no significado: pra mesa de trabalho, criado-mudo ou pra presentear e evangelizar.",meta:"Também em lote pra igrejas e ministérios",details:["Lote pra ações e eventos: consulte preço por quantidade"]},
+{id:"caneca-monster",name:"Caneca Monster Impressão 3D",line:"Geek",img:"assets/78f01404de.jpg",price:49.9,desc:"Caneca temática em dourado brilhante, feita pra quem leva o setup — e o café — a sério.",meta:"Pedido direto no WhatsApp",details:["Outros temas geek sob encomenda"]},
+{id:"luminaria-leao",name:"Luminária Leão Real",line:"Luminárias",img:"assets/b321af4257.jpg",price:79.9,desc:"Mais que decoração: um companheiro de luz suave pro quarto do bebê, que acalma na hora de dormir e encanta de dia.",meta:"Iluminação LED suave",details:["Ideal pra quarto de bebê e criança","Presente de chá de bebê e aniversário"]},
+{id:"ovelhinha",name:"Ovelhinha",line:"Fé",img:"assets/2747447936.jpg",price:79.9,desc:"A ovelhinha que lembra, todo dia, que você é cuidado pelo Bom Pastor. Peça delicada pra decorar e presentear com propósito.",meta:"Pedido direto no WhatsApp",details:["Combina com a linha Fé da E3D"]},
+{id:"anel-poder",name:"Luminária Anel do Poder",line:"Geek",img:"assets/bd71f93ed1.jpg",price:89.9,desc:"Uma peça épica pra fãs de Senhor dos Anéis: o anel aceso sobre a base, com as inscrições brilhando no escuro.",meta:"Iluminação LED · peça de colecionador",details:["Base estável e resistente","Presente perfeito pra fã e colecionador"]},
+{id:"luminaria-palmeiras",name:"Luminária Personalizada Palmeiras",line:"Luminárias",img:"assets/bb283d34bc.jpg",price:79.99,desc:"O escudo aceso no seu quarto, escritório ou espaço gamer — personalizada com o seu nome. Presente que torcedor nenhum troca.",meta:"Personalizada com nome",details:["Outros times e temas sob consulta no WhatsApp"]},
+{id:"kit-natal",name:"Kit Natal Completo",line:"Natal",img:"assets/4e8fbaec7c.jpg",video:"assets/5a2a1733fe.mp4",price:65,priceNote:"kit completo",desc:"Papai Noel, árvore e rena com textura de tricô sobre bandeja decorativa. A cena de Natal pronta pra mesa, o aparador ou pra presentear sem errar.",meta:"Bandeja 19×10 cm · Papai Noel 5×7 cm · Árvore 7×9 cm · Rena 5×7 cm",details:["Pedido pelo WhatsApp — confirme disponibilidade e prazo na conversa"]},
+{id:"placa-nfc",name:"Placa NFC para avaliações no Google",line:"Corporativo / NFC",img:"assets/1ab2bb3626.jpg",price:null,desc:"Seu cliente sai satisfeito e nunca avalia? A placa com a sua logo e luz resolve: ele aproxima o celular e cai direto na página de avaliação do Google. Um toque, cinco estrelas.",meta:"Logo e cores da sua empresa · luz LED",details:["Formato sob medida pra sua marca","Aponta pro link que você quiser: Google, Instagram, cardápio, WhatsApp","Ideal pra balcão de clínica, loja, restaurante e doceria"]},
+{id:"chaveiro-personalizado",name:"Chaveiros personalizados (com ou sem NFC)",line:"Corporativo / NFC",img:"assets/8ad898e48f.jpg",price:null,desc:"Sua marca sempre à mão: chaveiro com a sua logo — e, na versão NFC, o cliente aproxima o celular e acessa Instagram, WhatsApp ou catálogo da sua empresa.",meta:"Lote a partir de 10 un. com preço de lote",details:["Brinde que o cliente usa todo dia — e lembra de você","Também em modelos de fé, festa e personagem"]},
+{id:"brindes-corporativos",name:"Brindes corporativos sob medida",line:"Corporativo / NFC",img:"assets/7463d0ce7f.jpg",price:null,desc:"Mini kettlebell com a marca da academia, medalha do seu evento, expositor pra sua joia: brinde com cara de prêmio, não de panfleto.",meta:"Produção em lote · arte personalizada",details:["Pra academias, eventos, corridas, lojas e premiações","Pedido mínimo de 1 unidade; lote a partir de 10"]}
+];
+var LINES=["Todos","Luminárias","Geek","Fé","Casa","Natal","Corporativo / NFC"];
+var state={line:"Todos",q:"",cart:{}};
+var $=function(s){return document.querySelector(s)};
+function money(v){return v.toLocaleString("pt-BR",{style:"currency",currency:"BRL"})}
+var WA_NUMBER="5513997832190";
+/* Sempre https://wa.me: o esquema antigo do app trava em tela preta no
+   navegador interno de apps. O wa.me abre o app do WhatsApp no celular
+   e o WhatsApp Web no computador, ja com a mensagem escrita. */
+function waLink(msg){
+  return "https://wa.me/"+WA_NUMBER+"?text="+encodeURIComponent(msg);
+}
+function productMsg(p){
+  return "Olá, E3D! Vi o catálogo e quero pedir: "+p.name+
+    (p.price!=null?" ("+money(p.price)+")":" (sob consulta)")+
+    ". Pode me passar prazo, entrega e como pago? Obrigado!";
+}
+function toast(msg){var t=$("#toast");t.textContent=msg;t.classList.add("show");setTimeout(function(){t.classList.remove("show")},2600)}
+var cartMsg="";
+function copyText(text){
+  var done=function(){toast("Lista copiada ✓ — cole no WhatsApp da E3D")};
+  var fail=function(){toast("Não deu pra copiar — chama no (13) 99783-2190")};
+  function fallback(){
+    var ta=document.createElement("textarea");
+    ta.value=text;ta.setAttribute("readonly","");
+    ta.style.position="fixed";ta.style.opacity="0";
+    document.body.appendChild(ta);ta.select();
+    try{document.execCommand("copy")?done():fail()}catch(err){fail()}
+    ta.remove();
+  }
+  if(navigator.clipboard&&navigator.clipboard.writeText){
+    navigator.clipboard.writeText(text).then(done,fallback);
+  }else fallback();
+}
+
+function renderFilters(){
+  $("#filters").innerHTML=LINES.map(function(l){
+    return '<button type="button" data-line="'+l+'" aria-pressed="'+(state.line===l)+'">'+l+'</button>';
+  }).join("");
+}
+function priceHtml(p){
+  if(p.price==null)return '<div class="price consulta">Sob consulta</div>';
+  return '<div class="price">'+money(p.price)+(p.priceNote?' <small>'+p.priceNote+'</small>':'')+'</div>';
+}
+function renderGrid(){
+  var q=state.q.toLowerCase();
+  var list=PRODUCTS.filter(function(p){
+    return (state.line==="Todos"||p.line===state.line)&&
+      (p.name+" "+p.line+" "+p.desc).toLowerCase().indexOf(q)>-1;
+  });
+  $("#grid").innerHTML=list.length?list.map(function(p){
+    var inCart=state.cart[p.id]>0;
+    return '<article class="card">'+
+      '<button class="ph" type="button" data-detail="'+p.id+'" aria-label="Ver detalhes de '+p.name+'">'+
+        '<img src="'+p.img+'" alt="'+p.name+'" loading="lazy">'+
+        '<span class="tag">'+p.line+'</span>'+(p.video?'<span class="vtag">▶ vídeo</span>':'')+
+      '</button><div class="bd"><h3>'+p.name+'</h3><p>'+p.desc+'</p>'+
+      '<div class="meta">'+p.meta+'</div>'+priceHtml(p)+
+      '<div class="actions"><a class="buy" target="_blank" rel="noopener" href="'+waLink(productMsg(p))+'">Pedir no WhatsApp</a>'+
+      '<div class="row"><button class="add'+(inCart?" done":"")+'" type="button" data-add="'+p.id+'">'+(inCart?"✓ Na lista ("+state.cart[p.id]+")":"Adicionar à lista")+'</button>'+
+      '<button class="detail" type="button" data-detail="'+p.id+'">Detalhes</button></div></div></div></article>';
+  }).join(""):'<div class="empty">Nada por aqui com esse filtro. Tenta outra palavra — ou manda sua ideia no WhatsApp que ela vira peça. 🖨️</div>';
+}
+function cartItems(){return Object.keys(state.cart).map(function(id){
+  return {p:PRODUCTS.filter(function(x){return x.id===id})[0],qty:state.cart[id]};
+}).filter(function(i){return i.qty>0})}
+function renderCart(){
+  var items=cartItems();
+  var count=items.reduce(function(s,i){return s+i.qty},0);
+  var total=items.reduce(function(s,i){return s+(i.p.price||0)*i.qty},0);
+  var bar=$("#cartbar");
+  bar.classList.toggle("show",count>0);
+  $("#openCart").textContent="Ver minha lista ("+count+(count===1?" item":" itens")+")"+(total>0?" · "+money(total):"")+" →";
+  $("#cartLines").innerHTML=items.length?items.map(function(i){
+    return '<div class="line"><img src="'+i.p.img+'" alt=""><div class="grow"><b>'+i.p.name+'</b><span>'+
+      (i.p.price!=null?money(i.p.price)+" cada":"sob consulta")+'</span></div>'+
+      '<div class="qty"><button type="button" data-dec="'+i.p.id+'" aria-label="Diminuir">−</button><strong>'+i.qty+'</strong>'+
+      '<button type="button" data-inc="'+i.p.id+'" aria-label="Aumentar">+</button></div></div>';
+  }).join(""):'<p class="note">Sua lista está vazia. Adicione peças do catálogo pra montar o pedido.</p>';
+  $("#cartTotal").textContent=money(total);
+  var consulta=items.some(function(i){return i.p.price==null});
+  $("#cartNote").textContent=consulta?"Itens sob consulta não entram no total — o valor é fechado na conversa, conforme tamanho, cor e quantidade.":"";
+  var lines=["Olá, E3D! Vi o catálogo e quero pedir:",""];
+  items.forEach(function(i){
+    lines.push("• "+i.qty+"x "+i.p.name+(i.p.price!=null?" — "+money(i.p.price*i.qty):" — (sob consulta)"));
+  });
+  if(total>0)lines.push("","Total dos itens com preço: "+money(total));
+  lines.push("","Pode me passar prazo, entrega e como pago? Obrigado!");
+  cartMsg=items.length?lines.join("\n"):"Olá, E3D! Vi o catálogo e quero fazer um pedido. Pode me ajudar?";
+  var send=$("#sendWhats");
+  send.href=waLink(cartMsg);
+  send.classList.toggle("disabled",!items.length);
+  send.setAttribute("aria-disabled",items.length?"false":"true");
+  var copyBtn=$("#copyList");
+  if(copyBtn)copyBtn.disabled=!items.length;
+}
+function openSheet(id){$("#overlay").classList.add("show");$(id).classList.add("show")}
+function closeSheets(){$("#overlay").classList.remove("show");document.querySelectorAll(".sheet").forEach(function(s){s.classList.remove("show")})}
+function openDetail(id){
+  var p=PRODUCTS.filter(function(x){return x.id===id})[0];if(!p)return;
+  var media=p.video
+    ?'<video controls preload="none" poster="'+p.img+'" src="'+p.video+'"></video>'
+    :'<img class="big" src="'+p.img+'" alt="'+p.name+'">';
+  $("#detailBody").innerHTML='<div class="cols"><div>'+media+'</div><div>'+
+    '<span class="tag" style="position:static">'+p.line+'</span>'+
+    '<h3 style="margin-top:12px">'+p.name+'</h3><p>'+p.desc+'</p>'+
+    '<ul>'+p.details.map(function(d){return "<li>"+d+"</li>"}).join("")+
+    '<li>Prazo: 5 dias úteis (personalizados), após prévia aprovada e pagamento</li>'+
+    '<li>Entrega em mãos na Baixada Santista; envio pra todo o Brasil</li></ul>'+
+    priceHtml(p)+
+    '<div class="stack"><a class="btn btn-wa" target="_blank" rel="noopener" href="'+waLink(productMsg(p))+'">Pedir no WhatsApp</a>'+
+    '<button class="btn btn-ghost" type="button" data-add="'+p.id+'">Adicionar à lista do pedido</button></div>'+
+    '</div></div>';
+  openSheet("#detailSheet");
+}
+document.addEventListener("click",function(e){
+  var wa=e.target.closest('a[href*="wa.me/"]');
+  if(wa){
+    e.preventDefault();
+    if(wa.getAttribute("aria-disabled")==="true")return;
+    toast("Abrindo o WhatsApp…");
+    var win=null;
+    try{win=window.open(wa.href,"_blank")}catch(err){}
+    if(win){try{win.opener=null}catch(err){}}
+    else window.location.assign(wa.href);
+    return;
+  }
+  if(e.target.closest("[data-copy-list]")){copyText(cartMsg);return}
+  var add=e.target.closest("[data-add]"),det=e.target.closest("[data-detail]"),
+      inc=e.target.closest("[data-inc]"),dec=e.target.closest("[data-dec]"),
+      fil=e.target.closest("[data-line]"),close=e.target.closest("[data-close]");
+  if(add){state.cart[add.dataset.add]=(state.cart[add.dataset.add]||0)+1;renderGrid();renderCart();
+    toast("Adicionado à sua lista ✓");return}
+  if(det){openDetail(det.dataset.detail);return}
+  if(inc){state.cart[inc.dataset.inc]++;renderGrid();renderCart();return}
+  if(dec){state.cart[dec.dataset.dec]=Math.max(0,state.cart[dec.dataset.dec]-1);renderGrid();renderCart();return}
+  if(fil){state.line=fil.dataset.line;renderFilters();renderGrid();return}
+  if(close){closeSheets();return}
+});
+$("#search").addEventListener("input",function(e){state.q=e.target.value;renderGrid()});
+$("#openCart").addEventListener("click",function(){renderCart();openSheet("#cartSheet")});
+$("#overlay").addEventListener("click",closeSheets);
+document.addEventListener("keydown",function(e){if(e.key==="Escape")closeSheets()});
+renderFilters();renderGrid();renderCart();
+</script>
+
+<script>
+(function(){
+  var PARTS = {"assets/47a4800aa7.mp4": 6, "assets/5a2a1733fe.mp4": 6, "assets/ee7a90092e.mp4": 5};
+  var cache = {};
+  function load(src){
+    if(cache[src]) return cache[src];
+    var n = PARTS[src]; if(!n) return Promise.resolve(src);
+    var jobs = [];
+    for(var i=0;i<n;i++) jobs.push(fetch(src+'.part'+i).then(function(r){return r.arrayBuffer();}));
+    cache[src] = Promise.all(jobs).then(function(bufs){
+      return URL.createObjectURL(new Blob(bufs,{type:'video/mp4'}));
+    });
+    return cache[src];
+  }
+  function fix(el){
+    var src = el.getAttribute('src');
+    if(src && PARTS[src] && !el.dataset.blobbed){
+      el.dataset.blobbed = '1';
+      load(src).then(function(url){ el.src = url; });
+    }
+  }
+  function scan(root){
+    (root.querySelectorAll ? root.querySelectorAll('video[src]') : []).forEach(fix);
+    if(root.tagName === 'VIDEO') fix(root);
+  }
+  document.addEventListener('DOMContentLoaded', function(){ scan(document); });
+  new MutationObserver(function(muts){
+    muts.forEach(function(m){ m.addedNodes.forEach(function(n){ if(n.nodeType===1) scan(n); }); });
+  }).observe(document.documentElement, {childList:true, subtree:true});
+})();
+</script>
+</body>
+</html>
